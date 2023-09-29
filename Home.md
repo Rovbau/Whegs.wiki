@@ -1,4 +1,4 @@
-# Welome
+# Welcome
 
 Whegs is a robot with special wheels, which is a combination of legs and wheels.
 
